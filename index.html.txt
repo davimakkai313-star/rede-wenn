@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>redewenn Store | Loja Oficial</title>
+<meta name="description" content="Adquira seu VIP na loja oficial do nosso servidor BedWars!">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #090b16;
+  color: white;
+}
+
+header {
+  height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8%;
+  background: #101326;
+  border-bottom: 1px solid #292d49;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 900;
+  color: #a855f7;
+}
+
+nav a {
+  color: #ccc;
+  text-decoration: none;
+  margin-left: 25px;
+}
+
+nav a:hover {
+  color: #a855f7;
+}
+
+.hero {
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 50px 20px;
+  background:
+    radial-gradient(ellipse at center, #30205f 0%, #090b16 70%);
+}
+
+.hero h1 {
+  font-size: clamp(35px, 6vw, 65px);
+  margin-bottom: 18px;
+}
+
+.hero h1 span {
+  color: #a855f7;
+}
+
+.hero p {
+  color: #aaa;
+  font-size: 17px;
+  max-width: 550px;
+  line-height: 1.6;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 14px 30px;
+  border-radius: 9px;
+  background: #9333ea;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: #a855f7;
+  transform: translateY(-3px);
+}
+
+.store {
+  padding: 65px 8%;
+  text-align: center;
+}
+
+.store h2 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  color: #999;
+  margin-bottom: 40px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #14182b;
+  border: 1px solid #303452;
+  border-radius: 15px;
+  padding: 30px 20px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: #a855f7;
+}
+
+.vip-icon {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.card ul {
+  list-style: none;
+  color: #aaa;
+  line-height: 2;
+  margin-bottom: 15px;
+}
+
+.price {
+  font-size: 27px;
+  color: #c084fc;
+  font-weight: bold;
+}
+
+.card button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #9333ea;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #a855f7;
+}
+
+.vip { border-top: 4px solid #22c55e; }
+.wenn { border-top: 4px solid #3b82f6; }
+.beta { border-top: 4px solid #eab308; }
+.flyer { border-top: 4px solid #ec4899; }
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #777;
+  background: #101326;
+  margin-top: 50px;
+}
+
+@media(max-width: 600px) {
+  header {
+    padding: 15px;
+    height: auto;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav a {
+    margin: 0 8px;
+    font-size: 13px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">BEDWARS STORE</div>
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#loja">VIPs</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<section class="hero" id="inicio">
+  <h1>LOJA <span>BEDWARS</span></h1>
+  <p>
+    Evolua sua experiência no servidor!
+    Escolha seu VIP e desbloqueie vantagens exclusivas.
+  </p>
+  <a href="#loja" class="btn">VER VIPs</a>
+</section>
+
+<section class="store" id="loja">
+  <h2>NOSSOS VIPs</h2>
+  <p class="subtitle">Escolha seu plano e aproveite!</p>
+
+  <div class="products">
+
+    <div class="card vip">
+      <div class="vip-icon">💚</div>
+      <h3>VIP</h3>
+      <ul>
+        <li>✔ Tag exclusiva</li>
+        <li>✔ Benefícios especiais</li>
+        <li>✔ Destaque no servidor</li>
+      </ul>
+      <div class="price">R$ 9,90</div>
+      <button onclick="comprar('VIP')">COMPRAR</button>
+    </div>
+
+    <div class="card wenn">
+      <div class="vip-icon">💎</div>
+      <h3>WENN</h3>
+      <ul>
+        <li>✔ Tag WENN</li>
+        <li>✔ Benefícios premium</li>
+        <li>✔ Vantagens exclusivas</li>
+      </ul>
+      <div class="price">R$ 19,90</div>
+      <button onclick="comprar('WENN')">COMPRAR</button>
+    </div>
+
+    <div class="card beta">
+      <div class="vip-icon">⚡</div>
+      <h3>BETA</h3>
+      <ul>
+        <li>✔ Tag BETA</li>
+        <li>✔ Acesso especial</li>
+        <li>✔ Benefícios exclusivos</li>
+      </ul>
+      <div class="price">R$ 29,90</div>
+      <button onclick="comprar('BETA')">COMPRAR</button>
+    </div>
+
+    <div class="card flyer">
+      <div class="vip-icon">🚀</div>
+      <h3>FLYER</h3>
+      <ul>
+        <li>✔ Tag FLYER</li>
+        <li>✔ Benefícios especiais</li>
+        <li>✔ Destaque premium</li>
+      </ul>
+      <div class="price">R$ 39,90</div>
+      <button onclick="comprar('FLYER')">COMPRAR</button>
+    </div>
+
+  </div>
+</section>
+
+<footer id="contato">
+  <p>© 2026 REDEWENN - Todos os direitos reservados.</p>
+  <p>Servidor Minecraft BedWars</p>
+</footer>
+
+<script>
+function comprar(vip) {
+  const discord = "https://discord.gg/hbUK94BghE";
+  window.open(discord, "_blank");
+}
+</script>
+
+</body>
+</html>
